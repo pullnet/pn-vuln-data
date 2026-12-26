@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "generated_at": "2026-12-26T18:22:14Z",
+  "buckets_count": 32,
+  "attribution": {
+    "source": "Wordfence Intelligence (Defiant, Inc.)",
+    "source_url": "https://www.wordfence.com/threat-intel/vulnerabilities/",
+    "license_url": "https://www.wordfence.com/wordfence-intelligence-terms-and-conditions/",
+    "cve_notice": "CVE: Copyright The MITRE Corporation",
+    "cve_terms_url": "https://www.cve.org/Legal/TermsOfUse"
+  },
+  "records_in_feed": 46961,
+  "records_skipped": 121,
+  "software": 19034,
+  "ranges": 54403,
+  "buckets": {
+    "00": {
+      "sha256": "8c2879e64f5ab9f3c4cf31cc55b05a197788cee138a48e319b0eb9afb0066334",
+      "bytes": 87955
+    },
+    "01": {
+      "sha256": "c17008f23a71cb8316924299ad65940a88827dd7f9e0a1e61c4e50e389ba0129",
+      "bytes": 88707
+    },
+    "02": {
+      "sha256": "49151a38e18e7f6acd5938d539fcf95805379be3be698e108b49a79b3b4796b2",
+      "bytes": 84345
+    },
+    "03": {
+      "sha256": "0eef57dfa826194e14a99c1fa219afdfbf9a6285329f2641a3d0a7407c833f56",
+      "bytes": 78608
+    },
+    "04": {
+      "sha256": "a9696c385526d55ed4d895d88f6f235073dc3b3d874c5bffb3ef3c842b9fbf01",
+      "bytes": 81134
+    },
+    "05": {
+      "sha256": "ce2bdb6cd99086052121d226b372908fcc8c060345f1fd3b1598b94420854d71",
+      "bytes": 86287
+    },
+    "06": {
+      "sha256": "83637294a3d54c959a8c1c1766c3eb74cb7ff6baf6989b5630da8883a4275f6d",
+      "bytes": 79205
+    },
+    "07": {
+      "sha256": "820e87a9230eba89a1665c1238038b5bee345594c60b2ebb9d856d68dff4a330",
+      "bytes": 86613
+    },
+    "08": {
+      "sha256": "2cfe4f3893e5f6abf2fc7ad5adfeca75f8e3f0f96fc4c07fe998e5303b677c12",
+      "bytes": 80946
+    },
+    "09": {
+      "sha256": "66d3e0c8037737d0bb222ff606789ac0e0896ca383b4efe1252ffb0694158eae",
+      "bytes": 83293
+    },
+    "10": {
+      "sha256": "6c7af4d574a3198b1dbbaddcf8d4e61851e22c2c0e542d0e7807cf8e7d21b4b1",
+      "bytes": 78328
+    },
+    "11": {
+      "sha256": "17a0efb76fcbe660cd2e9b82077f642be659c2928e8f543074b6b2d067cd377c",
+      "bytes": 98326
+    },
+    "12": {
+      "sha256": "03b62b39f366c3092b20608f2b9b4606c52bf9a09ae37bc76b9a9a566394feeb",
+      "bytes": 77812
+    },
+    "13": {
+      "sha256": "aa8250ef20347517fdb64f8df73e89e27594046d1571ff7c80c9d30820071e9b",
+      "bytes": 89007
+    },
+    "14": {
+      "sha256": "83e2f685912ba0313c99a085f0282c6667ce55b93c5bc997c2d7b8d873ca294c",
+      "bytes": 76603
+    },
+    "15": {
+      "sha256": "88b2e607bc36622e535d2028a5f6f9c3464121a6b6cee13148817a35cab1e78a",
+      "bytes": 97311
+    },
+    "16": {
+      "sha256": "78e4b0bb491eb5f3cf439c90412c80caafec1562a1ddc37e2f84bd44c7e988c1",
+      "bytes": 87764
+    },
+    "17": {
+      "sha256": "a3743e52eb0e766e01274378eacb021494177849b90b9b40e8a81d08f970e159",
+      "bytes": 83284
+    },
+    "18": {
+      "sha256": "9646f8a1a250aafb5425dd2ba9b1c41914aa192fdd5622328b066d6fe98ac0d5",
+      "bytes": 90916
+    },
+    "19": {
+      "sha256": "7875a81eadac819c3b96be30fd48f6824af828eadb6d5785c167ec51b4e0d8ac",
+      "bytes": 83542
+    },
+    "20": {
+      "sha256": "559a2a4fd1dd8b78dec09cf4e5c3262a37f4c60a8b7229c3e2a97ab34357c43a",
+      "bytes": 75133
+    },
+    "21": {
+      "sha256": "8f4c29dd225d5b67102355e52bd4d0f67bd0aebb61f1b99d4d2a7fcf99e328aa",
+      "bytes": 211663
+    },
+    "22": {
+      "sha256": "32791ebb800b0dc706ff56842483350e991510881808cf3ae272716e4e5b5585",
+      "bytes": 73892
+    },
+    "23": {
+      "sha256": "deafc2fb622e7b33c0a435f78353ac1be79b23a96ddcf607dc50451cc56b0676",
+      "bytes": 77725
+    },
+    "24": {
+      "sha256": "8ff026b40bdbb146b76e9e93a5414dec9cef0c36651e025879b874f5bf7f290b",
+      "bytes": 81918
+    },
+    "25": {
+      "sha256": "fa1835be440a762393ffae6fe57acc1865731ce5e2205f5af0773b2b3ad1484c",
+      "bytes": 83623
+    },
+    "26": {
+      "sha256": "fb0504443f95b4ab0a6b5a43156e1a8341a95393d84d7251a7d0fa36b47873fc",
+      "bytes": 78488
+    },
+    "27": {
+      "sha256": "6f4924bdd9f231e6473978321fbaa54f351b9b4d78d4632e0d13ff1985e5cd83",
+      "bytes": 102189
+    },
+    "28": {
+      "sha256": "bcb0b6f4edf2061a7015fc3ea23672ebc5e4ba16468a9f074d5800969536ecf4",
+      "bytes": 79209
+    },
+    "29": {
+      "sha256": "701f633f233989dd182ad21ee772b8ca4a780ebdc4d573968e65bb89ba06013e",
+      "bytes": 85884
+    },
+    "30": {
+      "sha256": "4cef1fe4103bbd2c9a1da0fd552f8bbcb51e14704f2887818b56f07ff81dbfb7",
+      "bytes": 81539
+    },
+    "31": {
+      "sha256": "439393114ff69ed564e6cc0c71859b434b49f4398ee41bd0320b6cc35301dd92",
+      "bytes": 74473
+    }
+  }
+}
